@@ -1,0 +1,13 @@
+mlflow==3.7.0
+torch==2.16.0
+onnx
+onnxruntime==1.32.0
+scikit-learn
+pandas
+numpy
+joblib
+Pillow
+matplotlib
+fastapi
+uvicorn
+python-multipart

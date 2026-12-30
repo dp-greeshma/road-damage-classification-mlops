@@ -1,0 +1,15 @@
+
+services:
+  road-damage-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    image: road-damage-api:latest
+
+    container_name: road-damage-container
+
+    ports:
+      - "8001:8000"
+
+    restart: unless-stopped
