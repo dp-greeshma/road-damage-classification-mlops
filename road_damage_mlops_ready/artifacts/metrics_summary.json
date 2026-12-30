@@ -1,0 +1,10 @@
+{
+    "efficientnet_test_accuracy": 0.8972,
+    "efficientnet_macro_precision": 0.8712,
+    "efficientnet_macro_recall": 0.8611,
+    "efficientnet_macro_f1": 0.8651,
+    "hog_test_accuracy": 0.6731,
+    "hog_macro_f1": 0.5466,
+    "onnx_prediction_agreement": 1.0,
+    "onnx_cpu_speedup": 3.16
+}
